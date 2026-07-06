@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Truly Sorry ❤️</title>
+    <meta name="description" content="A letter from my heart, just for you.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="heart-loader"></div>
+        <p>Loading with love...</p>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="background-container" id="particles">
+        <!-- Floating hearts and petals will be injected by JS -->
+    </div>
+
+    <!-- Floating Music Button -->
+    <div class="music-controller glass">
+        <label for="music-upload" class="music-btn" title="Upload our favorite song">
+            🎵
+        </label>
+        <input type="file" id="music-upload" accept="audio/*" hidden>
+        <audio id="bg-music" loop></audio>
+    </div>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero glass-panel fade-in-up">
+            <h1 class="main-title">I'm Truly Sorry <span class="heart-pulse">❤️</span></h1>
+            <p class="subtitle">I know I hurt you by speaking loudly. You didn't deserve that. I'm deeply sorry.</p>
+            <div class="typewriter-container">
+                <p id="typewriter-text"></p>
+            </div>
+        </section>
+
+        <!-- Love Letter Section -->
+        <section class="letter-section glass-panel fade-in-up">
+            <h2>A Letter From My Heart</h2>
+            <div class="letter-content">
+                <p>My love,</p>
+                <p>I'm really sorry. I know my loud voice hurt you, and I regret it deeply. You are the most precious person in my life, and seeing you upset hurts me even more.</p>
+                <p>I promise to become better, to listen more, stay calm, and always respect your feelings. You mean everything to me.</p>
+                <p>If I could take back that moment, I would. Since I can't, all I can do is sincerely ask for your forgiveness.</p>
+                <p>Please give me one more chance to make you smile again.</p>
+                <p class="signature">I love you today, tomorrow, and always. <span class="heart-pulse">❤️</span></p>
+            </div>
+        </section>
+
+        <!-- Reasons I Love You -->
+        <section class="reasons-section fade-in-up">
+            <h2>Why You Mean Everything</h2>
+            <div class="cards-container">
+                <div class="reason-card glass">
+                    <span class="emoji">✨</span>
+                    <p>Your smile brightens my world.</p>
+                </div>
+                <div class="reason-card glass">
+                    <span class="emoji">🦋</span>
+                    <p>You make me a better person.</p>
+                </div>
+                <div class="reason-card glass">
+                    <span class="emoji">🤝</span>
+                    <p>You always support me.</p>
+                </div>
+                <div class="reason-card glass">
+                    <span class="emoji">⏳</span>
+                    <p>Every moment with you is special.</p>
+                </div>
+                <div class="reason-card glass">
+                    <span class="emoji">💖</span>
+                    <p>You're my favorite person.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promises -->
+        <section class="promises-section glass-panel fade-in-up">
+            <h2>My Promises to You</h2>
+            <ul class="promise-list">
+                <li><span class="check">✓</span> I'll never raise my voice at you again.</li>
+                <li><span class="check">✓</span> I'll always communicate with respect.</li>
+                <li><span class="check">✓</span> I'll listen before reacting.</li>
+                <li><span class="check">✓</span> I'll protect your heart.</li>
+                <li><span class="check">✓</span> I'll love you more every day.</li>
+            </ul>
+        </section>
+
+        <!-- Final Section -->
+        <section class="final-section fade-in-up">
+            <div class="glowing-heart-container">
+                <div class="glowing-heart"></div>
+                <h2>Can You Forgive Me? <span class="heart-pulse">❤️</span></h2>
+            </div>
+            
+            <div class="button-group" id="decision-buttons">
+                <button class="btn btn-yes glass" id="btn-yes">💖 Yes, I Forgive You</button>
+                <button class="btn btn-wait glass" id="btn-wait">🤍 I Need More Time</button>
+            </div>
+
+            <div id="response-message" class="hidden glass-panel"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with all my love, just for you <span class="heart-pulse">❤️</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
